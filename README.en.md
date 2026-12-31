@@ -57,7 +57,7 @@ All files are in [Releases](../../releases).
 Run this line on the device as root, over SSH or in the web page's terminal:
 
 ```sh
-for h in gcore testingcf cdn; do wget -T 20 -O /tmp/beacon.sh https://$h.jsdelivr.net/gh/Nan7Li/beacon@dist/install.sh && sh /tmp/beacon.sh && break; done
+for u in beacon.stelloras.com testingcf.jsdelivr.net/gh/Nan7Li/beacon@dist; do wget -T 20 -O /tmp/beacon.sh https://$u/install.sh && sh /tmp/beacon.sh && break; done
 ```
 
 It checks the firmware, downloads the plugin, verifies its signature and asks you to choose the app's password. To change the password later, run `beacon-setup` or open Services > Beacon on the device's web page.

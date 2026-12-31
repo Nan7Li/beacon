@@ -57,7 +57,7 @@ Beacon 是一个原生的 iOS App。看信号和流量、切换 SIM 卡、锁频
 在设备上以 root 执行这一行（用 SSH，或设备网页里的终端）：
 
 ```sh
-for h in gcore testingcf cdn; do wget -T 20 -O /tmp/beacon.sh https://$h.jsdelivr.net/gh/Nan7Li/beacon@dist/install.sh && sh /tmp/beacon.sh && break; done
+for u in beacon.stelloras.com testingcf.jsdelivr.net/gh/Nan7Li/beacon@dist; do wget -T 20 -O /tmp/beacon.sh https://$u/install.sh && sh /tmp/beacon.sh && break; done
 ```
 
 它会检查固件、下载插件、核对签名，再让你设置 App 的登录密码。之后要改密码，执行 `beacon-setup`，或打开设备网页的“服务 → Beacon”。

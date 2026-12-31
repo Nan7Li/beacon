@@ -59,7 +59,7 @@ Beacon 是一個原生的 iOS App。看信號和流量、切換 SIM 卡、鎖頻
 在設備上以 root 執行這一行（用 SSH，或設備網頁裡的終端）：
 
 ```sh
-for h in gcore testingcf cdn; do wget -T 20 -O /tmp/beacon.sh https://$h.jsdelivr.net/gh/Nan7Li/beacon@dist/install.sh && sh /tmp/beacon.sh && break; done
+for u in beacon.stelloras.com testingcf.jsdelivr.net/gh/Nan7Li/beacon@dist; do wget -T 20 -O /tmp/beacon.sh https://$u/install.sh && sh /tmp/beacon.sh && break; done
 ```
 
 它會檢查固件、下載插件、核對簽名，再讓你設定 App 的登入密碼。之後要改密碼，執行 `beacon-setup`，或打開設備網頁的「服務 → Beacon」。
