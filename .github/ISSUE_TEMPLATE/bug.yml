@@ -1,0 +1,16 @@
+name: 問題回報 / Bug report
+description: 功能不正常、連不上、顯示錯誤
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 遇到什麼問題 / What went wrong
+      description: 做了什麼、看到什麼。截圖請先遮住電話號碼和 Wi-Fi 密碼。
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: 診斷報告 / Diagnostic report
+      description: 在 App 的「更多 → 診斷報告」點「複製報告」，貼到這裡。登入不了時，登入頁也有。
