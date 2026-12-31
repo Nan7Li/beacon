@@ -4,11 +4,12 @@
 set -e
 KEY=/etc/apk/keys/beacon.pem
 FILE=/tmp/beacon-install.apk
-# The mirrors keep a branch for hours but serve an exact commit at once, so the newest commit is looked up first.
+# The website always has the newest package. The mirrors keep a branch for hours but serve an exact commit at once, so the newest commit is looked up.
 # cdn.jsdelivr.net and raw.githubusercontent.com are often unreachable in mainland China, so they come last.
 REV=$(wget -q -T 10 -O - https://api.github.com/repos/Nan7Li/beacon/commits/dist 2>/dev/null | jsonfilter -e '@.sha' 2>/dev/null || true)
 case "$REV" in ''|*[!0-9a-f]*) REV=dist ;; esac
-SOURCES="https://gcore.jsdelivr.net/gh/Nan7Li/beacon@$REV/beacon.apk
+SOURCES="https://beacon.stelloras.com/beacon.apk
+https://gcore.jsdelivr.net/gh/Nan7Li/beacon@$REV/beacon.apk
 https://testingcf.jsdelivr.net/gh/Nan7Li/beacon@$REV/beacon.apk
 https://cdn.jsdelivr.net/gh/Nan7Li/beacon@$REV/beacon.apk
 https://raw.githubusercontent.com/Nan7Li/beacon/$REV/beacon.apk"
