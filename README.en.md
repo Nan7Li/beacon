@@ -36,10 +36,10 @@ Anything that interrupts the network asks first and shows the old and new settin
 
 ## Android and HarmonyOS
 
-[Version 0.7.1 beta 3](https://github.com/Nan7Li/beacon/releases/tag/v0.7.1-beta.3) is available. It has no home screen widgets yet and has not been fully tested on real phones. It uses the same device plugin as the iPhone app.
+[Version 0.7.1 beta 3](https://github.com/Nan7Li/beacon/releases/tag/v0.7.1-beta.4) is available. It has no home screen widgets yet and has not been fully tested on real phones. It uses the same device plugin as the iPhone app.
 
-- **Android** (7 or later): install [`Beacon-android.apk`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.3/Beacon-android.apk). If you have beta 1 or beta 2, uninstall it first.
-- **HarmonyOS** (7.0 or later): [`Beacon-harmonyos-unsigned.hap`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.3/Beacon-harmonyos-unsigned.hap) is unsigned, so sign it with your own Huawei developer certificate first.
+- **Android** (7 or later): install [`Beacon-android.apk`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.4/Beacon-android.apk). If you have beta 1 or beta 2, uninstall it first.
+- **HarmonyOS** (7.0 or later): [`Beacon-harmonyos-unsigned.hap`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.4/Beacon-harmonyos-unsigned.hap) is unsigned, so sign it with your own Huawei developer certificate first.
 
 ## Requirements
 

@@ -38,10 +38,10 @@ Beacon 是一個原生的 iOS App。看信號和流量、切換 SIM 卡、鎖頻
 
 ## 安卓和鴻蒙
 
-[測試版 0.7.1 beta 3](https://github.com/Nan7Li/beacon/releases/tag/v0.7.1-beta.3) 可以下載了，還沒有桌面小組件，也沒有在真機上完整測過。設備端插件和 iPhone 版相同。
+[測試版 0.7.1 beta 3](https://github.com/Nan7Li/beacon/releases/tag/v0.7.1-beta.4) 可以下載了，還沒有桌面小組件，也沒有在真機上完整測過。設備端插件和 iPhone 版相同。
 
-- **安卓**（7 以上）：安裝 [`Beacon-android.apk`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.3/Beacon-android.apk)。裝過 beta 1 或 beta 2 的話，要先移除舊版。
-- **鴻蒙**（7.0 以上）：[`Beacon-harmonyos-unsigned.hap`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.3/Beacon-harmonyos-unsigned.hap) 沒有簽名，要用自己的華為開發者證書簽名後才能安裝。
+- **安卓**（7 以上）：安裝 [`Beacon-android.apk`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.4/Beacon-android.apk)。裝過 beta 1 或 beta 2 的話，要先移除舊版。
+- **鴻蒙**（7.0 以上）：[`Beacon-harmonyos-unsigned.hap`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.4/Beacon-harmonyos-unsigned.hap) 沒有簽名，要用自己的華為開發者證書簽名後才能安裝。
 
 ## 需要什麼
 

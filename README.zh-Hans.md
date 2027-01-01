@@ -36,10 +36,10 @@ Beacon 是一个原生的 iOS App。看信号和流量、切换 SIM 卡、锁频
 
 ## 安卓和鸿蒙
 
-[测试版 0.7.1 beta 3](https://github.com/Nan7Li/beacon/releases/tag/v0.7.1-beta.3) 可以下载了，还没有桌面小组件，也没有在真机上完整测过。设备端插件和 iPhone 版相同。
+[测试版 0.7.1 beta 3](https://github.com/Nan7Li/beacon/releases/tag/v0.7.1-beta.4) 可以下载了，还没有桌面小组件，也没有在真机上完整测过。设备端插件和 iPhone 版相同。
 
-- **安卓**（7 以上）：安装 [`Beacon-android.apk`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.3/Beacon-android.apk)。装过 beta 1 或 beta 2 的话，要先卸载旧版。
-- **鸿蒙**（7.0 以上）：[`Beacon-harmonyos-unsigned.hap`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.3/Beacon-harmonyos-unsigned.hap) 没有签名，要用自己的华为开发者证书签名后才能安装。
+- **安卓**（7 以上）：安装 [`Beacon-android.apk`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.4/Beacon-android.apk)。装过 beta 1 或 beta 2 的话，要先卸载旧版。
+- **鸿蒙**（7.0 以上）：[`Beacon-harmonyos-unsigned.hap`](https://github.com/Nan7Li/beacon/releases/download/v0.7.1-beta.4/Beacon-harmonyos-unsigned.hap) 没有签名，要用自己的华为开发者证书签名后才能安装。
 
 ## 需要什么
 
